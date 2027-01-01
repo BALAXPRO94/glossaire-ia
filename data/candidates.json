@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T23:36:40Z",
+ "generated": "2027-01-01T06:54:14Z",
  "errors": [],
  "candidates": [
   {
@@ -8,7 +8,7 @@
    "type": "User",
    "repo": "Gathin23/cleanyourtv",
    "repo_url": "https://github.com/Gathin23/cleanyourtv",
-   "stars": 67947,
+   "stars": 67978,
    "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
    "topic": "claude-code",
    "first_seen": "2026-10-19T04:41:01Z"
@@ -19,7 +19,7 @@
    "type": "User",
    "repo": "JuneYaooo/rea-video",
    "repo_url": "https://github.com/JuneYaooo/rea-video",
-   "stars": 23282,
+   "stars": 23328,
    "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI…",
    "topic": "agent-skills",
    "first_seen": "2026-11-05T17:23:59Z"
@@ -30,7 +30,7 @@
    "type": "User",
    "repo": "ersinkoc/phonebox",
    "repo_url": "https://github.com/ersinkoc/phonebox",
-   "stars": 21500,
+   "stars": 21570,
    "description": "Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding…",
    "topic": "claude-code",
    "first_seen": "2026-11-19T20:37:11Z"
@@ -41,7 +41,7 @@
    "type": "User",
    "repo": "erkamyaman/rust-anything",
    "repo_url": "https://github.com/erkamyaman/rust-anything",
-   "stars": 19011,
+   "stars": 19033,
    "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Claude Code plugin and skill that also works in Codex and Cursor. Ports…",
    "topic": "agent-skills",
    "first_seen": "2026-11-18T11:41:28Z"
@@ -52,7 +52,7 @@
    "type": "Organization",
    "repo": "patch-gg/pixelfx",
    "repo_url": "https://github.com/patch-gg/pixelfx",
-   "stars": 14706,
+   "stars": 14725,
    "description": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
    "topic": "agent-skills",
    "first_seen": "2026-11-01T06:04:21Z"
@@ -63,9 +63,9 @@
    "type": "Organization",
    "repo": "PopostAI/popost",
    "repo_url": "https://github.com/PopostAI/popost",
-   "stars": 14048,
+   "stars": 14112,
    "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+…",
-   "topic": "agent-skills",
+   "topic": "claude-code",
    "first_seen": "2026-12-17T00:04:57Z"
   },
   {
@@ -74,7 +74,7 @@
    "type": "User",
    "repo": "Jakeschincariol/day-trader-skill",
    "repo_url": "https://github.com/Jakeschincariol/day-trader-skill",
-   "stars": 13982,
+   "stars": 13998,
    "description": "11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar.",
    "topic": "claude-skills",
    "first_seen": "2026-10-14T08:10:08Z"
@@ -85,7 +85,7 @@
    "type": "Organization",
    "repo": "openfilm/openfilm",
    "repo_url": "https://github.com/openfilm/openfilm",
-   "stars": 12767,
+   "stars": 12837,
    "description": "The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.",
    "topic": "claude-code",
    "first_seen": "2026-12-15T11:59:56Z"
@@ -102,26 +102,26 @@
    "first_seen": "2026-11-19T11:39:28Z"
   },
   {
-   "login": "microsoft",
-   "url": "https://github.com/microsoft",
-   "type": "Organization",
-   "repo": "microsoft/TokenEconomizer",
-   "repo_url": "https://github.com/microsoft/TokenEconomizer",
-   "stars": 9816,
-   "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
-   "topic": "claude-code",
-   "first_seen": "2026-11-01T00:07:53Z"
-  },
-  {
    "login": "shinyobjectz",
    "url": "https://github.com/shinyobjectz",
    "type": "User",
    "repo": "shinyobjectz/raea",
    "repo_url": "https://github.com/shinyobjectz/raea",
-   "stars": 9527,
+   "stars": 9842,
    "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU.…",
-   "topic": "agent-skills",
+   "topic": "claude-code",
    "first_seen": "2026-11-10T21:18:07Z"
+  },
+  {
+   "login": "microsoft",
+   "url": "https://github.com/microsoft",
+   "type": "Organization",
+   "repo": "microsoft/TokenEconomizer",
+   "repo_url": "https://github.com/microsoft/TokenEconomizer",
+   "stars": 9820,
+   "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
+   "topic": "claude-code",
+   "first_seen": "2026-11-01T00:07:53Z"
   },
   {
    "login": "qybaihe",
@@ -129,7 +129,7 @@
    "type": "User",
    "repo": "qybaihe/bla",
    "repo_url": "https://github.com/qybaihe/bla",
-   "stars": 9475,
+   "stars": 9480,
    "description": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite,…",
    "topic": "claude-code",
    "first_seen": "2026-11-08T17:55:47Z"
@@ -140,7 +140,7 @@
    "type": "User",
    "repo": "alchaincyf/huashu-art-motion",
    "repo_url": "https://github.com/alchaincyf/huashu-art-motion",
-   "stars": 9358,
+   "stars": 9370,
    "description": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
    "topic": "claude-skills",
    "first_seen": "2026-10-21T11:49:20Z"
@@ -151,7 +151,7 @@
    "type": "User",
    "repo": "haydenschmitty/floorplan",
    "repo_url": "https://github.com/haydenschmitty/floorplan",
-   "stars": 8796,
+   "stars": 8803,
    "description": "See how your app actually fits together. An interactive, plain-English map of your codebase, drawn by Claude or Codex.",
    "topic": "claude-code",
    "first_seen": "2026-11-09T06:27:57Z"
@@ -162,21 +162,10 @@
    "type": "User",
    "repo": "EL4CTEO/fast-anything",
    "repo_url": "https://github.com/EL4CTEO/fast-anything",
-   "stars": 8762,
+   "stars": 8777,
    "description": "Fast Anything is an open-source profiler and code optimizer for developers and AI coding agents.",
    "topic": "agent-skills",
    "first_seen": "2026-11-15T16:21:48Z"
-  },
-  {
-   "login": "Leonxlnx",
-   "url": "https://github.com/Leonxlnx",
-   "type": "User",
-   "repo": "Leonxlnx/earshot",
-   "repo_url": "https://github.com/Leonxlnx/earshot",
-   "stars": 8319,
-   "description": "Sound effects for coding agents: ask in plain words and earshot renders the sound in code. CPU-only, no audio model, open source.",
-   "topic": "claude-code",
-   "first_seen": "2026-10-14T08:10:08Z"
   },
   {
    "login": "doorlessai",
@@ -184,10 +173,21 @@
    "type": "Organization",
    "repo": "doorlessai/explainer-video",
    "repo_url": "https://github.com/doorlessai/explainer-video",
-   "stars": 8281,
+   "stars": 8349,
    "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI…",
    "topic": "claude-skills",
    "first_seen": "2026-12-16T05:56:48Z"
+  },
+  {
+   "login": "Leonxlnx",
+   "url": "https://github.com/Leonxlnx",
+   "type": "User",
+   "repo": "Leonxlnx/earshot",
+   "repo_url": "https://github.com/Leonxlnx/earshot",
+   "stars": 8343,
+   "description": "Sound effects for coding agents: ask in plain words and earshot renders the sound in code. CPU-only, no audio model, open source.",
+   "topic": "claude-code",
+   "first_seen": "2026-10-14T08:10:08Z"
   },
   {
    "login": "nexu-io",
@@ -195,7 +195,7 @@
    "type": "Organization",
    "repo": "nexu-io/opengame",
    "repo_url": "https://github.com/nexu-io/opengame",
-   "stars": 8277,
+   "stars": 8289,
    "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
    "topic": "agent-skills",
    "first_seen": "2026-11-27T23:27:15Z"
@@ -206,21 +206,10 @@
    "type": "User",
    "repo": "KKKKhazix/agent-autoloop",
    "repo_url": "https://github.com/KKKKhazix/agent-autoloop",
-   "stars": 7725,
+   "stars": 7727,
    "description": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
    "topic": "claude-code",
    "first_seen": "2026-11-05T17:23:59Z"
-  },
-  {
-   "login": "simbasjungles",
-   "url": "https://github.com/simbasjungles",
-   "type": "User",
-   "repo": "simbasjungles/free-my-tv",
-   "repo_url": "https://github.com/simbasjungles/free-my-tv",
-   "stars": 7464,
-   "description": "A fast, ad-free home screen for Google TV, LG webOS and Samsung Tizen. One button to undo.",
-   "topic": "claude-code",
-   "first_seen": "2026-10-21T17:12:38Z"
   },
   {
    "login": "lymvista",
@@ -228,10 +217,21 @@
    "type": "User",
    "repo": "lymvista/DeskDive",
    "repo_url": "https://github.com/lymvista/DeskDive",
-   "stars": 7463,
+   "stars": 7491,
    "description": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. <6 ms capture, MCP for coding agents, instant takeover, any model.",
    "topic": "claude-code",
    "first_seen": "2026-12-23T18:59:11Z"
+  },
+  {
+   "login": "simbasjungles",
+   "url": "https://github.com/simbasjungles",
+   "type": "User",
+   "repo": "simbasjungles/free-my-tv",
+   "repo_url": "https://github.com/simbasjungles/free-my-tv",
+   "stars": 7467,
+   "description": "A fast, ad-free home screen for Google TV, LG webOS and Samsung Tizen. One button to undo.",
+   "topic": "claude-code",
+   "first_seen": "2026-10-21T17:12:38Z"
   },
   {
    "login": "onehumanbeing",
@@ -239,7 +239,7 @@
    "type": "User",
    "repo": "onehumanbeing/esp32-iphone-agent",
    "repo_url": "https://github.com/onehumanbeing/esp32-iphone-agent",
-   "stars": 6681,
+   "stars": 6694,
    "description": "Let Claude Code, Codex or any AI agent control a real iPhone or Android phone. No Mac, no jailbreak; Manina CLI on Windows or Mac needs no board, or use a $7…",
    "topic": "claude-code",
    "first_seen": "2026-11-18T11:41:28Z"
@@ -250,7 +250,7 @@
    "type": "Organization",
    "repo": "clipy-recorder/clipy",
    "repo_url": "https://github.com/clipy-recorder/clipy",
-   "stars": 6665,
+   "stars": 6668,
    "description": "Open-source AI screen recorder and Loom alternative for Mac, Windows and Linux. Record your screen and talk: AI agents like Claude Code, Codex and Cursor get…",
    "topic": "claude-code",
    "first_seen": "2026-12-21T15:20:02Z"
@@ -261,7 +261,7 @@
    "type": "User",
    "repo": "pierridotite/mobile-agent-testers",
    "repo_url": "https://github.com/pierridotite/mobile-agent-testers",
-   "stars": 5974,
+   "stars": 5984,
    "description": "AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken…",
    "topic": "claude-code",
    "first_seen": "2026-12-12T14:47:49Z"
@@ -272,7 +272,7 @@
    "type": "User",
    "repo": "artemnovitckii/claude-animation-skills",
    "repo_url": "https://github.com/artemnovitckii/claude-animation-skills",
-   "stars": 4768,
+   "stars": 4824,
    "description": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more.…",
    "topic": "claude-skills",
    "first_seen": "2026-11-26T03:34:20Z"
@@ -283,7 +283,7 @@
    "type": "Organization",
    "repo": "NVlabs/nanolize",
    "repo_url": "https://github.com/NVlabs/nanolize",
-   "stars": 4740,
+   "stars": 4763,
    "description": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
    "topic": "claude-code",
    "first_seen": "2026-12-30T17:00:10Z"
@@ -294,7 +294,7 @@
    "type": "Organization",
    "repo": "Motionsites-AI/claude-skill",
    "repo_url": "https://github.com/Motionsites-AI/claude-skill",
-   "stars": 4654,
+   "stars": 4671,
    "description": "MotionSites Cinematic Web Builder: make Claude build websites that feel like a movie. 4 free skills, 39 designs with their full prompts.",
    "topic": "claude-code",
    "first_seen": "2026-12-31T06:21:02Z"
@@ -305,10 +305,21 @@
    "type": "User",
    "repo": "NiazMorshed2007/reanimate",
    "repo_url": "https://github.com/NiazMorshed2007/reanimate",
-   "stars": 4546,
+   "stars": 4556,
    "description": "A Claude Code skill that reverse-engineers any animation frame by frame, then proves the copy moves the same.",
    "topic": "claude-skills",
    "first_seen": "2026-11-03T17:03:22Z"
+  },
+  {
+   "login": "XinaTian",
+   "url": "https://github.com/XinaTian",
+   "type": "User",
+   "repo": "XinaTian/MROffice",
+   "repo_url": "https://github.com/XinaTian/MROffice",
+   "stars": 4527,
+   "description": "MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source editors closest to Microsoft Office (documents, spreadsheets, presentations,…",
+   "topic": "claude-code",
+   "first_seen": "2027-01-01T06:54:14Z"
   },
   {
    "login": "reacher-z",
@@ -316,7 +327,7 @@
    "type": "User",
    "repo": "reacher-z/Awesome-REA",
    "repo_url": "https://github.com/reacher-z/Awesome-REA",
-   "stars": 4353,
+   "stars": 4358,
    "description": "Curated tools, case studies and papers for reverse engineering websites, games, apps, binaries, firmware and protocols. Source-reviewed, English and Chinese.",
    "topic": "agent-skills",
    "first_seen": "2026-11-08T17:55:47Z"
@@ -327,10 +338,21 @@
    "type": "User",
    "repo": "Misakago/langcore-live2d-studio",
    "repo_url": "https://github.com/Misakago/langcore-live2d-studio",
-   "stars": 4310,
+   "stars": 4321,
    "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
    "topic": "agent-skills",
    "first_seen": "2026-12-11T23:30:10Z"
+  },
+  {
+   "login": "DeadInternetStudios",
+   "url": "https://github.com/DeadInternetStudios",
+   "type": "User",
+   "repo": "DeadInternetStudios/wet-pixels",
+   "repo_url": "https://github.com/DeadInternetStudios/wet-pixels",
+   "stars": 4261,
+   "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+   "topic": "agent-skills",
+   "first_seen": "2026-12-31T06:21:02Z"
   },
   {
    "login": "DenisSergeevitch",
@@ -338,7 +360,7 @@
    "type": "User",
    "repo": "DenisSergeevitch/ex-ussr-kinship-research",
    "repo_url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
-   "stars": 3986,
+   "stars": 3990,
    "description": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR.…",
    "topic": "agent-skills",
    "first_seen": "2026-11-03T23:23:31Z"
@@ -349,32 +371,10 @@
    "type": "User",
    "repo": "UnderleveledBuilder/awesome-short-drama-skills",
    "repo_url": "https://github.com/UnderleveledBuilder/awesome-short-drama-skills",
-   "stars": 3844,
+   "stars": 3850,
    "description": "AI 短剧 · 漫剧 Skill（技能包）精选：剧本、改编、分镜、Seedance / 可灵 / MiniMax 视频提示词，千问、豆包、龙虾 OpenClaw、WorkBuddy、Claude Code、Codex 等智能体可用 | Curated agent skills for AI short drama,…",
    "topic": "claude-skills",
    "first_seen": "2026-10-20T14:18:54Z"
-  },
-  {
-   "login": "DeadInternetStudios",
-   "url": "https://github.com/DeadInternetStudios",
-   "type": "User",
-   "repo": "DeadInternetStudios/wet-pixels",
-   "repo_url": "https://github.com/DeadInternetStudios/wet-pixels",
-   "stars": 3816,
-   "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
-   "topic": "agent-skills",
-   "first_seen": "2026-12-31T06:21:02Z"
-  },
-  {
-   "login": "DozenTwelve",
-   "url": "https://github.com/DozenTwelve",
-   "type": "User",
-   "repo": "DozenTwelve/Papermorph",
-   "repo_url": "https://github.com/DozenTwelve/Papermorph",
-   "stars": 3562,
-   "description": "An AI skill that turns books into animated, narrated, interactive web experiences",
-   "topic": "claude-skills",
-   "first_seen": "2026-10-23T17:07:19Z"
   },
   {
    "login": "Aaryan1524",
@@ -382,7 +382,7 @@
    "type": "User",
    "repo": "Aaryan1524/Visualize",
    "repo_url": "https://github.com/Aaryan1524/Visualize",
-   "stars": 3453,
+   "stars": 3464,
    "description": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a…",
    "topic": "claude-skills",
    "first_seen": "2026-12-10T09:36:58Z"
@@ -393,7 +393,7 @@
    "type": "User",
    "repo": "caru-ini/stack-diagram",
    "repo_url": "https://github.com/caru-ini/stack-diagram",
-   "stars": 3426,
+   "stars": 3429,
    "description": "Agent skill: describe your stack in a sentence, get an architecture diagram with official logos",
    "topic": "claude-skills",
    "first_seen": "2026-11-02T21:42:28Z"
@@ -404,7 +404,7 @@
    "type": "User",
    "repo": "danielwh2/ply2d",
    "repo_url": "https://github.com/danielwh2/ply2d",
-   "stars": 3342,
+   "stars": 3348,
    "description": "ply2d: zero-WebGL 2.5D pixel-art engine (6.9 KiB gzip), model importers, React components, engine adapters, and coding-agent skill.",
    "topic": "agent-skills",
    "first_seen": "2026-12-18T09:35:39Z"
@@ -415,7 +415,7 @@
    "type": "User",
    "repo": "andrew-babo/muse4ai",
    "repo_url": "https://github.com/andrew-babo/muse4ai",
-   "stars": 2978,
+   "stars": 2984,
    "description": "Muse4AI — open-source desktop app that gives your Muse accounts lasting AI employees (identity, memory, skills) and lets Claude, ChatGPT, Cursor and other…",
    "topic": "agent-skills",
    "first_seen": "2026-12-10T09:36:58Z"
@@ -426,7 +426,7 @@
    "type": "Organization",
    "repo": "voyager-so/vork",
    "repo_url": "https://github.com/voyager-so/vork",
-   "stars": 2944,
+   "stars": 2949,
    "description": "3D, VFX and motion graphics engine for AI agents. Written in Rust on Vulkan and Metal to render fast on your GPU.",
    "topic": "agent-skills",
    "first_seen": "2026-12-06T11:53:58Z"
@@ -437,7 +437,7 @@
    "type": "User",
    "repo": "TiElixir/blender-anything",
    "repo_url": "https://github.com/TiElixir/blender-anything",
-   "stars": 2899,
+   "stars": 2907,
    "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
    "topic": "agent-skills",
    "first_seen": "2026-12-27T05:44:41Z"
@@ -459,21 +459,10 @@
    "type": "User",
    "repo": "morluto/awesome-reverse-engineering",
    "repo_url": "https://github.com/morluto/awesome-reverse-engineering",
-   "stars": 2806,
+   "stars": 2810,
    "description": "Curated reverse-engineering tools and learning resources for binaries, apps, firmware, formats, and protocols.",
    "topic": "agent-skills",
    "first_seen": "2026-12-25T01:19:42Z"
-  },
-  {
-   "login": "fengyiqicoder",
-   "url": "https://github.com/fengyiqicoder",
-   "type": "User",
-   "repo": "fengyiqicoder/awesome-fable-5.2",
-   "repo_url": "https://github.com/fengyiqicoder/awesome-fable-5.2",
-   "stars": 2766,
-   "description": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 309 live works (every link checked) + 179 video demos, each with a GIF…",
-   "topic": "claude-skills",
-   "first_seen": "2026-12-01T16:04:47Z"
   },
   {
    "login": "mankidev",
@@ -481,10 +470,21 @@
    "type": "User",
    "repo": "mankidev/antialgorithm",
    "repo_url": "https://github.com/mankidev/antialgorithm",
-   "stars": 2761,
+   "stars": 2774,
    "description": "Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI.",
    "topic": "claude-skills",
    "first_seen": "2026-12-18T21:58:55Z"
+  },
+  {
+   "login": "fengyiqicoder",
+   "url": "https://github.com/fengyiqicoder",
+   "type": "User",
+   "repo": "fengyiqicoder/awesome-fable-5.2",
+   "repo_url": "https://github.com/fengyiqicoder/awesome-fable-5.2",
+   "stars": 2767,
+   "description": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 309 live works (every link checked) + 179 video demos, each with a GIF…",
+   "topic": "claude-skills",
+   "first_seen": "2026-12-01T16:04:47Z"
   },
   {
    "login": "komako-workshop",
@@ -492,7 +492,7 @@
    "type": "User",
    "repo": "komako-workshop/stringers",
    "repo_url": "https://github.com/komako-workshop/stringers",
-   "stars": 2701,
+   "stars": 2716,
    "description": "The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo motions, 160 paywalls, 1,000 ASO storefronts, 814 video ads,…",
    "topic": "agent-skills",
    "first_seen": "2026-12-29T17:15:36Z"
@@ -503,7 +503,7 @@
    "type": "User",
    "repo": "brianlee0113/hire-your-mck",
    "repo_url": "https://github.com/brianlee0113/hire-your-mck",
-   "stars": 2670,
+   "stars": 2680,
    "description": "Brief it like a partner. Get the deck in minutes. McKinsey-style decks with editable charts and a source for every number — built by an ex-McKinsey…",
    "topic": "claude-skills",
    "first_seen": "2026-12-19T12:06:35Z"
@@ -525,7 +525,7 @@
    "type": "User",
    "repo": "morganlinton/BeautifulRust",
    "repo_url": "https://github.com/morganlinton/BeautifulRust",
-   "stars": 2402,
+   "stars": 2403,
    "description": "Agent Skills that teach coding agents to write, review, and port idiomatic Rust, plus a tested clippy config. Works with Claude Code, Codex, Copilot, Cursor,…",
    "topic": "claude-skills",
    "first_seen": "2026-10-25T23:16:31Z"
@@ -536,7 +536,7 @@
    "type": "User",
    "repo": "scrolltide/ai-studio-skill",
    "repo_url": "https://github.com/scrolltide/ai-studio-skill",
-   "stars": 2320,
+   "stars": 2328,
    "description": "Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds…",
    "topic": "claude-skills",
    "first_seen": "2026-12-26T01:10:59Z"
@@ -558,7 +558,7 @@
    "type": "User",
    "repo": "gulucaptain/Best-Paper-Writing-Skill",
    "repo_url": "https://github.com/gulucaptain/Best-Paper-Writing-Skill",
-   "stars": 2226,
+   "stars": 2228,
    "description": "[Writing] Claude / Codex skill for drafting abstracts, introductions, methods and experiments in the style of CVPR/ICCV/NeurIPS best papers, distilled from 60…",
    "topic": "claude-skills",
    "first_seen": "2026-12-25T01:19:42Z"
@@ -569,7 +569,7 @@
    "type": "User",
    "repo": "fournarin/claymation",
    "repo_url": "https://github.com/fournarin/claymation",
-   "stars": 2196,
+   "stars": 2209,
    "description": "Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent.",
    "topic": "claude-skills",
    "first_seen": "2026-12-29T23:37:47Z"
@@ -613,7 +613,7 @@
    "type": "Organization",
    "repo": "TubeLabHQ/youtube-research-skills",
    "repo_url": "https://github.com/TubeLabHQ/youtube-research-skills",
-   "stars": 1889,
+   "stars": 1897,
    "description": "AI agent skills for YouTube research. Outlier videos, niche finding & validation, competitor research, comment mining, title formulas, thumbnail concepts,…",
    "topic": "claude-skills",
    "first_seen": "2026-12-27T05:44:41Z"
@@ -628,6 +628,17 @@
    "description": "56 free video effects for Claude Code: drop in a talking-head clip, type /effects orbit. Face tracking, behind-your-head layers. From Hop Studio by…",
    "topic": "claude-skills",
    "first_seen": "2026-12-31T06:21:02Z"
+  },
+  {
+   "login": "Dodaios",
+   "url": "https://github.com/Dodaios",
+   "type": "Organization",
+   "repo": "Dodaios/ste80-humanizer",
+   "repo_url": "https://github.com/Dodaios/ste80-humanizer",
+   "stars": 1483,
+   "description": "STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy…",
+   "topic": "claude-skills",
+   "first_seen": "2027-01-01T06:54:14Z"
   }
  ]
 }
